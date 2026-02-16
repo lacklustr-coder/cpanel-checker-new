@@ -1,0 +1,91 @@
+╔════════════════════════════════════════════════════════╗
+║                                                        ║
+║         cPanel Checker GUI - QUICK START GUIDE         ║
+║                                                        ║
+╚════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ EASIEST METHOD (Windows):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   1. Double-click:  run-gui.bat
+   
+   That's it! GUI will start automatically.
+
+
+✨ LINUX / macOS METHOD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   1. First time: chmod +x run-gui.sh
+   
+   2. Run: ./run-gui.sh
+
+
+✨ UNIVERSAL METHOD (Any OS):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   python launcher.py
+
+
+✨ CREATE DESKTOP SHORTCUT (Windows):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   python create-shortcut.py
+   
+   Then click the shortcut on your Desktop!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ QUICK REFERENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Windows?        → Double-click run-gui.bat
+Linux/macOS?    → ./run-gui.sh
+Anywhere?       → python launcher.py
+Desktop icon?   → python create-shortcut.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+What these do:
+  ✓ Check Python 3.8+ installed
+  ✓ Verify all dependencies
+  ✓ Auto-install missing packages
+  ✓ Start the GUI app
+  ✓ Show helpful errors
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help?
+  📖 Read LAUNCH_GUIDE.md for full instructions
+  📖 Read RUNNING.md for detailed setup
+  📖 Read LAUNCHER_SUMMARY.md for all options
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Troubleshooting:
+  
+  "Python not found?"
+    → Install from https://python.org
+    → Windows: Check "Add Python to PATH"
+  
+  "Module error?"
+    → pip install -r requirements-gui.txt
+  
+  "Permission denied?" (Linux/macOS)
+    → chmod +x run-gui.sh
+  
+  Still stuck?
+    → Try: python launcher.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All set? Pick your method above and go!
+
+✨ The GUI automatically handles:
+   - Sanitizing credential lists
+   - Removing invalid and duplicate entries
+   - Multi-threaded scanning (up to 100 threads)
+   - Real-time progress and statistics
+
+Enjoy! 🎉
